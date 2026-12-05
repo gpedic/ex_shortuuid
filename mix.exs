@@ -76,12 +76,19 @@ defmodule ShortUUID.Mixfile do
   end
 
   defp package do
-    # These are the default files included in the package
     [
       name: :shortuuid,
       description:
         "ShortUUID - encode UUIDs as concise, unambiguous strings, URL-safe by default, with predefined and custom alphabets",
-      files: ["lib", "mix.exs", "README*", "LICENSE*", "CHANGELOG*", "usage-rules.md"],
+      files: [
+        "lib/shortuuid.ex",
+        "lib/shortuuid",
+        "mix.exs",
+        "README*",
+        "LICENSE*",
+        "CHANGELOG*",
+        "usage-rules.md"
+      ],
       maintainers: ["Goran Pedić"],
       licenses: ["MIT"],
       links: %{"GitHub" => @url, "Changelog" => "#{@url}/blob/master/CHANGELOG.md"}
